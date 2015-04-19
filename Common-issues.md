@@ -1,1 +1,1 @@
-* Currently we're having troubles with firefox, please use chrome.
+* Currently we're having troubles with Firefox, please use Chrome.
