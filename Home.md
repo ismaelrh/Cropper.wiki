@@ -22,6 +22,8 @@ Developed for Zaragoza Space Apps 2015 "Crop alert - learning from the growers" 
 Daniel Barea, Diego Ceresuela, Ismael Rodríguez, Sergio Soro and David Vergara.
 Based on the application [Ethermap](https://github.com/dwilhelm89/Ethermap) created by [Dennis Wilhelm](https://github.com/dwilhelm89).
 
+![Cropper interface](http://imageshack.com/a/img901/1987/t9XaeZ.png)
+
 ## Creators
 
 **Daniel Barea**
