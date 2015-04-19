@@ -5,9 +5,9 @@ We have integrated NASA's opendata by using APIs offered by them. There are two 
 
 ![NASA's opendata graph](http://imageshack.com/a/img673/8567/RvxTjZ.png)
 
-* NVDI map publicied by nasa is the second source we have used, it allows us to identify which zones are better to crop and which not. These information can be used to determine how efficient are your crops. Information about it can be found in NASA's [web]:
+* NDVI map publicied by nasa is the second source we have used, it allows us to identify which zones are better to crop and which not. These information can be used to determine how efficient are your crops. Information about it can be found in NASA's [web]:
 
-![NVDI map](http://imagizer.imageshack.us/a/img661/5981/ToZCZ2.png)
+![NDVI map](http://imagizer.imageshack.us/a/img661/5981/ToZCZ2.png)
 
 ##Crow-sourced data
 The most important data comes from users who can enhance the global view ofered by NASA adding images and precise data about events which are happening in real time. Information like which kind of pesticide that has been used to erradicate a plague can be shared and will be stored forever in the database system.
