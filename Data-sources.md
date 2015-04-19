@@ -14,3 +14,9 @@ The most important data comes from users who can enhance the global view ofered 
 
 [data]:https://data.nasa.gov/developer/external/planetary/#earth-temperature-anomalies
 [web]:http://neo.sci.gsfc.nasa.gov/view.php?datasetId=MOD13A2_M_NDVI
+
+##Other sources
+
+* [OpenWeather]
+
+[OpenWeather]:https://openweathermap.org/
