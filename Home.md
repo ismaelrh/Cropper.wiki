@@ -57,30 +57,6 @@ Based on the application [Ethermap](https://github.com/dwilhelm89/Ethermap) crea
 * [Bower]
 * [Java]
 
-
-
-###Install dependencies (Ubuntu)
-
-It is assumed that you have installed node.js (developed using 0.10.26) and Java (1.7).
-```
-sudo apt-get install couchdb
-npm install -g grunt-cli
-npm install -g bower
-npm install -g forever
-
-```
-
-###Run
-
-It is assumed that you have CouchDB running (sudo service couchdb start).
-```
-chmod +x RUN.sh
-./RUN.sh
-
-```
-
-
-
 ###License
 
 [Apache v2.0](license.md) - Dennis Wilhelm 2014
