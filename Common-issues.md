@@ -1,0 +1,1 @@
+* Currently we're having troubles with firefox, please use chrome.
