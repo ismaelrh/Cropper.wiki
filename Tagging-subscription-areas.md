@@ -8,4 +8,4 @@ A subscription area can be done by drawing a normal polygon or a rectangle, usin
 
 In addittion there is some other information related to the area that will be shown (zone stats) appart from any new property you want to create. Information like a thermal anomalies graph.
 
-Thermal anomalies graph image
+![Thermal anomalies graph](http://imageshack.com/a/img538/5520/WlAdCY.png)
