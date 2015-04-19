@@ -9,7 +9,7 @@ We have integrated NASA's opendata by using APIs offered by them. There are two 
 
 ![NDVI map](http://imagizer.imageshack.us/a/img661/5981/ToZCZ2.png)
 
-##Crow-sourced data
+##Crowd-sourced data
 The most important data comes from users who can enhance the global view ofered by NASA adding images and precise data about events which are happening in real time. Information like which kind of pesticide that has been used to erradicate a plague can be shared and will be stored forever in the database system.
 
 [data]:https://data.nasa.gov/developer/external/planetary/#earth-temperature-anomalies
